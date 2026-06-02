@@ -1,0 +1,14 @@
+{
+  "total_chunks": 115,
+  "modelo_embeddings": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "chunk_size": 500,
+  "chunk_overlap": 100,
+  "documentos": {
+    "doc1_homicidios_por_entidad.txt": 15,
+    "doc2_carteles_tierra_caliente.txt": 18,
+    "doc3_desplazamiento_forzado.txt": 17,
+    "doc4_extorsion_cobro_piso.txt": 17,
+    "doc5_militarizacion_vs_prevencion.txt": 20,
+    "doc6_causas_socioeconomicas_subregistro_rural.txt": 28
+  }
+}
