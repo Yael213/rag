@@ -1,0 +1,115 @@
+TÍTULO: Extorsión y Cobro de Piso en México: Evolución y Sectores Afectados (2019-2025)
+FUENTES: INEGI-ENVIPE, INEGI-ENVE, Coparmex, ANPEC, Gaceta de Diputados, Latam21, Criterio
+FECHA DE COMPILACIÓN: Junio 2026
+
+=======================================================================
+1. DEFINICIÓN Y MARCO LEGAL
+=======================================================================
+
+El "cobro de piso" o "cobro de derecho de piso" es una modalidad de extorsión
+en la que organizaciones criminales exigen pagos periódicos a negocios,
+productores o personas a cambio de "permitirles" operar en un territorio bajo
+su control. Está tipificado en el Artículo 390 del Código Penal Federal.
+
+=======================================================================
+2. MAGNITUD DEL DELITO: DATOS OFICIALES Y ENCUESTAS
+=======================================================================
+
+2.1 ENVIPE 2024 (INEGI, datos de victimización 2023-2024):
+- Durante 2023, en México se cometieron 747,000 delitos de extorsión.
+  De éstos, 113,000 correspondieron a extorsiones en vía pública, en
+  establecimientos o al cobro de piso (INEGI-ENVIPE, citado por Latam21, 2026).
+- Para 2023, en el país se registraron 309.5 delitos de extorsión en la
+  modalidad de cobro de piso por día (Gaceta Parlamentaria, octubre 2025).
+- El costo nacional por inseguridad y delito según ENVIPE 2024 asciende a
+  282,000 millones de pesos, equivalente al 1.15% del PIB.
+
+2.2 ENVE 2023 (Encuesta Nacional de Victimización de Empresas, INEGI):
+- El 27% de las empresas en México fueron víctimas de algún delito en 2023,
+  frente al 24.6% de 2022.
+- La extorsión es el delito más reportado por las empresas: 1 de cada 4 que
+  reportaron un delito fue por extorsión.
+- Tasa de prevalencia de extorsión empresarial en 2023: 1,744 por cada 10,000
+  unidades económicas en operación (vs. 1,562 en 2022). Tendencia al alza.
+
+2.3 ENVIPE 2025 (datos de victimización 2024):
+- Se estimaron 33.5 millones de delitos asociados con 23.1 millones de víctimas,
+  equivalente a una tasa de 34,918 delitos por cada 100,000 habitantes. La
+  tasa de incidencia delictiva aumentó estadísticamente respecto a 2023.
+
+=======================================================================
+3. IMPACTO ECONÓMICO
+=======================================================================
+
+- La Alianza Nacional de Pequeños Comerciantes (ANPEC) estimó en 2024 que el
+  cobro de piso representa entre el 10% y el 20% del ingreso de las micro y
+  pequeñas empresas (Senado de la República, 2024).
+- La Coparmex indicó en 2025 que el delito de extorsión (incluyendo cobro de
+  piso) representó pérdidas económicas por más de 1,000 millones de dólares.
+- Medios internacionales como Reuters y El País han documentado cómo la extorsión
+  deforma los mercados, presiona precios de productos básicos como el limón y
+  la tortilla, y provoca el cierre de negocios en Guerrero, Michoacán y Veracruz.
+
+=======================================================================
+4. SECTORES ECONÓMICOS MÁS AFECTADOS
+=======================================================================
+
+Los sectores documentados con mayor afectación por cobro de piso son:
+
+4.1 COMERCIO Y PEQUEÑAS EMPRESAS
+Micro y pequeñas empresas son las más vulnerables, especialmente en zonas de
+alta presencia del crimen organizado. El comercio minorista es sistemáticamente
+el sector más reportado como víctima en la ENVE.
+
+4.2 TRANSPORTE Y LOGÍSTICA
+El sector transportista enfrenta extorsiones en carreteras, principalmente en
+Guerrero, Veracruz, Michoacán y Tamaulipas. El SESNSP registra una tendencia
+a la baja en el robo a transportistas, aunque analistas de Integralia señalan
+que hay un probable subregistro; destaca el caso de Guerrero, donde no se
+registró ninguna carpeta de investigación por ese delito en 2024 pese a los
+reportes en medios (Integralia, febrero 2025).
+
+4.3 SECTOR AGRÍCOLA
+Productores de aguacate y limón en Michoacán han sido extorsionados por el CJNG
+y Los Viagras, según confirmó SEDENA en noviembre de 2024. La extorsión al
+sector agrícola en Tierra Caliente es un elemento central de la economía
+criminal de la región.
+
+4.4 SECTOR EDUCATIVO
+Se ha reportado cobro de piso a maestros en distintas regiones. El diario
+El Universal documentó en julio de 2024 que durante el sexenio de AMLO se
+abrieron doce carpetas de investigación por cobro de piso en escuelas. En
+abril de 2025, en la escuela primaria Lázaro Cárdenas (Michoacán), los
+delincuentes utilizaron a alumnos como intermediarios para entregar amenazas
+al personal docente.
+
+4.5 ACTIVIDADES DE RECREACIÓN Y DEPORTE
+La práctica deportiva en zonas de alta incidencia también ha sido objeto de
+extorsiones, un fenómeno documentado como parte de la expansión de actividades
+antes fuera del radar del crimen organizado.
+
+=======================================================================
+5. TENDENCIA HISTÓRICA DE LA EXTORSIÓN
+=======================================================================
+
+La extorsión en México muestra una tendencia de largo plazo al alza, con
+expansión hacia sectores que anteriormente no eran blanco del crimen organizado.
+La tasa empresarial de victimización, aunque en niveles menores a los de hace
+una década, muestra un repunte en 2023 respecto a 2022.
+
+El delito se ha posicionado, según Milenio (junio 2025), entre los principales
+crímenes del país por su capacidad de generar ingresos al crimen organizado
+sin requerir confrontación directa con fuerzas de seguridad.
+
+=======================================================================
+REFERENCIAS
+=======================================================================
+- INEGI. ENVIPE 2024 y ENVIPE 2025 (Encuesta Nacional de Victimización y
+  Percepción sobre Seguridad Pública).
+- INEGI. ENVE 2023 (Encuesta Nacional de Victimización de Empresas).
+- Gaceta Parlamentaria, Cámara de Diputados. Octubre 2025.
+- Latinoamérica 21 / Criterio.hn. "Cobro de piso en México". Febrero 2026.
+- Coparmex. Comunicado sobre extorsión. Julio 2025.
+- ANPEC / Senado de la República. Estimaciones sobre cobro de piso. 2024.
+- Integralia. Reporte Anual de Incidencia Delictiva 2024. Febrero 2025.
+- Milenio. "Extorsión en México: el delito que se disparó". Junio 2025.

@@ -1,0 +1,185 @@
+TÍTULO: Causas Socioeconómicas de la Violencia, Subregistro Oficial y Diferencias Rural-Urbana en México
+FUENTES: SciELO, Redalyc, CASEDE, INEGI-ENVIPE, México Evalúa, El Independiente, ElCri.men
+FECHA DE COMPILACIÓN: Junio 2026
+
+=======================================================================
+SECCIÓN A: CAUSAS SOCIOECONÓMICAS DE LA VIOLENCIA URBANA
+=======================================================================
+
+A.1 FACTORES IDENTIFICADOS POR LA CIDH Y AUTORES ACADÉMICOS
+=======================================================================
+
+La Comisión Interamericana de Derechos Humanos (CIDH) identifica los siguientes
+factores socioeconómicos como determinantes de la violencia en México:
+"la desigualdad y la exclusión social, la pobreza, la estigmatización y los
+estereotipos, el desempleo (sobre todo de jóvenes), los bajos salarios, la
+discriminación, la migración forzada, los bajos niveles de educación, las
+condiciones precarias de la vivienda, los servicios de salud insuficientes,
+el fácil acceso a las armas y la impunidad, entre otros"
+(Azaola, E. "Desigualdad social e inseguridad en México 2007-2020", CASEDE).
+
+A.2 LA DESIGUALDAD COMO EJE EXPLICATIVO
+=======================================================================
+
+Diversos analistas han propuesto que el eje explicativo principal no está en
+la pobreza absoluta sino en el aumento de las desigualdades socioeconómicas
+(Briceño-León, 2005; Londoño y Guerrero, 2000). América Latina se ha convertido
+en la región más homicida del planeta sin ser la región más pobre, lo cual
+sugiere que la desigualdad, más que la pobreza per se, es el factor crítico
+(SciELO, "Violencias en México: las explicaciones y las ausencias", 2012).
+
+La corrupción es otro factor determinante. John Bailey (2014) analiza cómo la
+corrupción, junto con el crimen organizado y la violencia, atrapa al país en
+una "trampa de inseguridad" donde estos elementos se retroalimentan, debilitando
+la democracia y limitando el desarrollo (UNIR México, febrero 2026).
+
+A.3 EL ROL DEL EMPLEO JUVENIL Y EL CRIMEN ORGANIZADO
+=======================================================================
+
+Trabajar para el crimen organizado constituye un "empleo" con lógica económica
+propia. Medios y trabajos académicos señalan la causalidad de la violencia
+juvenil en: falta de oportunidades, pobreza, desigualdades socioeconómicas,
+precarización y marginalidad que excluye a los jóvenes del mercado formal
+(SciELO, 2012).
+
+Sin embargo, existe una advertencia académica importante: las explicaciones
+puramente economicistas son insuficientes. Autores como Eduardo Menéndez
+señalan que si bien comprenden la "facilidad" con que los jóvenes se enrolan
+en el narcotráfico, estos estudios no explican adecuadamente los niveles de
+violencia extrema y crueldad observados, que responden a lógicas adicionales
+de control territorial, demostración de poder y cultura organizacional criminal.
+
+A.4 HALLAZGO CONTRAINTERUITIVO: POBREZA Y EDUCACIÓN NO PREDICEN DIRECTAMENTE LA DELINCUENCIA
+=======================================================================
+
+Un análisis estadístico publicado en SciELO ("Educación, pobreza y delincuencia:
+¿nexos de la violencia en México?", 2019) encontró que:
+- Ni la incidencia de pobreza ni el promedio de escolaridad resultaron
+  estadísticamente significativos para explicar la tasa delictiva cuando se
+  incluyen otras variables simultáneamente.
+- Esto "destierra dos explicaciones socorridas": que la pobreza genera violencia
+  por "frustración social" y que la baja escolaridad predice delincuencia.
+- El factor explicativo clave en ese modelo resultó ser el sistema político y
+  la impunidad, no la pobreza ni la educación per se.
+
+=======================================================================
+SECCIÓN B: SUBREGISTRO Y DISCREPANCIAS ENTRE FUENTES OFICIALES
+=======================================================================
+
+B.1 LAS TRES FUENTES OFICIALES Y SUS LIMITACIONES
+=======================================================================
+
+En México existen tres fuentes de información sobre delitos:
+1. SESNSP: carpetas de investigación abiertas por Ministerios Públicos
+2. ENVIPE (INEGI): encuesta de victimización (estima delitos reales, incluso
+   los no denunciados)
+3. ENSU (INEGI): encuesta de percepción de seguridad urbana
+
+El denominador común entre estas fuentes es la impunidad y la "cifra negra":
+todos los actos delictivos no reportados al Ministerio Público o que no son
+objeto de investigación (El Independiente, marzo 2025).
+
+B.2 LA CIFRA NEGRA: MAGNITUD DEL SUBREGISTRO
+=======================================================================
+
+- El 93% de los delitos en México NO se denuncian o no generan investigación
+  oficial, según el INEGI. Solo el 7% de los delitos son conocidos por las
+  autoridades y reflejados en estadísticas oficiales (ENVIPE, citado por
+  Causa en Común / Nexos, 2025).
+
+- Para violencia sexual específicamente: el 99.7% de los casos de violencia
+  sexual contra mujeres mayores de 18 años (julio-diciembre 2021) no fueron
+  denunciados (México Evalúa, marzo 2022). El INEGI clasifica estos delitos en
+  una categoría agregada sin desagregar por tipo, lo que oculta la magnitud
+  real de cada delito específico.
+
+B.3 DISCREPANCIAS ENTRE INEGI Y SESNSP EN HOMICIDIOS
+=======================================================================
+
+Existen dos fuentes oficiales de homicidios:
+- INEGI: basada en certificados de defunción (sistema de salud)
+- SESNSP: basada en carpetas de investigación (sistema de justicia)
+
+El INEGI consistentemente registra más homicidios que el SESNSP para los mismos
+períodos. En enero de 2018, el SESNSP modificó su metodología y el feminicidio
+pasó a ser categoría distinta, lo que genera múltiples maneras de reportar
+los mismos hechos.
+
+Causa en Común ha documentado "anomalías" en los reportes del SESNSP que
+sugieren una probable reclasificación de víctimas de homicidio doloso hacia
+subcategorías menos visibles (homicidio culposo, "otros delitos contra la vida")
+para presentar falsas reducciones. Entre 2018-2024: homicidio doloso disminuyó
+11%, homicidio culposo aumentó 11%, y "otros delitos contra la vida" aumentaron
+103% —movimiento estadístico considerado anómalo por analistas (Nexos, 2025).
+
+B.4 MANIPULACIÓN DE CIFRAS Y FALTA DE CONFIABILIDAD
+=======================================================================
+
+"En México no existen datos confiables sobre el más grave de sus problemas,
+la inseguridad." Esta es la conclusión de Causa en Común (Nexos, 2025) tras
+años de monitoreo de las cifras del SESNSP.
+
+La desconfianza ciudadana hacia las instituciones, resultado de la impunidad,
+explica el grave subregistro. Las fiscalías, responsables de elaborar las
+carpetas de investigación, probablemente diluyen el número de delitos de alto
+impacto mediante su reclasificación en distintas subcategorías.
+
+A partir de febrero de 2026, el SESNSP publicará información a través del nuevo
+Registro Nacional de Incidencia Delictiva, con mayor desagregación y supervisión
+federal sobre la calidad de los registros estatales (México Evalúa, 2026).
+
+=======================================================================
+SECCIÓN C: DIFERENCIAS ENTRE VIOLENCIA RURAL Y METROPOLITANA
+=======================================================================
+
+C.1 VIOLENCIA EN ZONAS RURALES
+=======================================================================
+
+Las zonas rurales en México experimentan tipos específicos de violencia:
+- Control territorial por parte del crimen organizado sobre actividades
+  productivas primarias (agricultura, ganadería, extracción de recursos)
+- Extorsión sistemática a productores agrícolas (aguacate, limón, caña, maíz)
+- Desplazamiento forzado masivo de comunidades enteras
+- Menor acceso a servicios de seguridad y justicia: las corporaciones policiales
+  tienen presencia mínima en municipios rurales
+- Mayor subregistro: la lejanía y el miedo a represalias reducen aún más la tasa
+  de denuncia, ya de por sí baja
+
+Casos documentados: Tierra Caliente (Michoacán/Guerrero), Sierra de Guerrero,
+comunidades indígenas de Chiapas, municipios de Zacatecas y Sonora.
+
+C.2 VIOLENCIA EN ZONAS METROPOLITANAS
+=======================================================================
+
+En zonas urbanas y metropolitanas:
+- Mayor prevalencia de delitos patrimoniales (robo, fraude)
+- Extorsión a negocios y transporte urbano
+- Homicidios vinculados a disputas de franquicias criminales en colonias
+- Violencia de género más visible y documentada
+- Mayor acceso a servicios de denuncia, aunque la cifra negra sigue siendo
+  alta (93% promedio nacional)
+- Percepción de inseguridad muy alta: el 58.6% de mayores de 18 años percibe
+  que vivir en su ciudad es inseguro (ENSU, agosto-septiembre 2024)
+
+C.3 CONVERGENCIA DE AMBAS DINÁMICAS
+=======================================================================
+
+Un fenómeno creciente es la extensión de lógicas criminales rurales hacia
+zonas periurbanas y municipios semiurbanos, especialmente en estados como
+Guerrero, Michoacán, Veracruz y Chiapas, donde los límites entre violencia
+rural y urbana se difuminan. El cobro de piso y el control de mercados
+ilegales urbanos incorporan redes logísticas que operan en zonas rurales.
+
+=======================================================================
+REFERENCIAS
+=======================================================================
+- Azaola, E. "Desigualdad social e inseguridad en México 2007-2020". CASEDE. 2020.
+- SciELO. "Violencias en México: las explicaciones y las ausencias". 2012.
+- SciELO. "Educación, pobreza y delincuencia: ¿nexos de la violencia en México?". 2019.
+- UNIR México. "Desigualdad social en México: causas y consecuencias". Febrero 2026.
+- El Independiente. "Violencias y 'cifra negra'". Marzo 2025.
+- ElCri.men. "Subregistro de delitos en México". (Varios años, datos ENVIPE vs SESNSP).
+- México Evalúa. "Crece la cifra negra de la violencia sexual". Marzo 2022.
+- México Evalúa / Nexos. "Incidencia delictiva y algunas anomalías". 2025.
+- INEGI. ENVIPE 2025 (Reporte de resultados 33/25). Septiembre 2025.
+- México Evalúa. "Violencia en México 2015-2025". Febrero 2026.

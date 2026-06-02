@@ -1,0 +1,104 @@
+TÍTULO: Homicidios Dolosos en México por Entidad Federativa (2023-2026)
+FUENTES: SESNSP, Integralia, Infobae, La Jornada, Nexos
+FECHA DE COMPILACIÓN: Junio 2026
+
+=======================================================================
+1. PANORAMA NACIONAL
+=======================================================================
+
+En 2024, México registró 30,050 víctimas de homicidio doloso según cifras del
+Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública (SESNSP), lo
+que representó un incremento del 1% respecto a las cifras del mismo organismo
+para 2023. La tasa nacional de homicidios dolosos se redujo apenas 0.2% entre
+2023 y 2024, y aumentó en 15 entidades federativas durante ese mismo período.
+
+De enero a septiembre de 2023, se registraron 22,602 víctimas de homicidio
+doloso a nivel nacional, equivalente a aproximadamente 85 homicidios por día,
+según datos del SESNSP (Coparmex, Monitor de Seguridad, noviembre 2023).
+
+NOTA METODOLÓGICA CRÍTICA: El gobierno federal ha mezclado cifras del INEGI
+(años 2018-2023) con cifras del SESNSP (año 2024) para presentar comparativos.
+Dado que el INEGI registra más homicidios que el SESNSP en años equivalentes,
+esta mezcla produce una aparente reducción del 7% que analistas como Causa en
+Común califican de engañosa (Nexos - Paz y Seguridad, 2025).
+
+=======================================================================
+2. ENTIDADES CON MAYOR CONCENTRACIÓN DE HOMICIDIOS DOLOSOS
+=======================================================================
+
+Según el reporte anual de Integralia (febrero 2025) con datos del SESNSP al
+31 de diciembre de 2024, las entidades con las tasas más altas de homicidio
+doloso por cada 100 mil habitantes son:
+
+TOP ENTIDADES POR NÚMERO ABSOLUTO DE HOMICIDIOS (2024):
+- Guanajuato: concentra el 9.4% del total nacional
+- Sinaloa: concentra el 7.9% del total nacional
+- Chihuahua: concentra el 7.5% del total nacional
+- Baja California: concentra el 7.2% del total nacional
+- Estado de México: 7.1% del total nacional
+- Michoacán: 6.4% del total nacional
+- Morelos: 5% del total nacional
+
+Según la SESNSP (marzo 2026), ocho entidades concentran el 54.2% del total
+nacional de homicidios dolosos: Guanajuato, Sinaloa, Chihuahua, Baja California,
+Morelos, Veracruz, Estado de México y Oaxaca.
+
+Para enero de 2024 (Infobae, febrero 2024), las entidades con mayor incidencia
+absoluta fueron: Guanajuato (250 casos), Estado de México (222), Baja California
+(196), Chihuahua (191), Michoacán (156) y Jalisco (153).
+
+Un informe de la Auditoría Superior de la Federación (ASF, revisión Cuenta
+Pública 2024, publicado en La Jornada, abril 2026) señala que Guanajuato,
+Sinaloa, Chihuahua y Baja California concentran alrededor de un tercio de los
+homicidios dolosos del país. Estos cuatro estados comparten un rasgo adicional:
+sus corporaciones policiales estatales están por debajo del mínimo de 1.8 policías
+por cada mil habitantes recomendado por el propio SESNSP. El promedio nacional
+en 2024 fue de 0.9, la mitad del mínimo recomendado.
+
+=======================================================================
+3. TENDENCIAS RECIENTES (2024-2026)
+=======================================================================
+
+Desde septiembre de 2024, el gobierno federal reporta una disminución del 44%
+en los homicidios dolosos diarios a nivel nacional. Al comparar enero-octubre
+de 2024 contra el mismo periodo de 2025, 26 entidades federativas redujeron
+su promedio diario de homicidios. Las reducciones más notables fueron:
+- Zacatecas: -70.5%
+- Chiapas: -58.7%
+- Quintana Roo: -57.3%
+- Guerrero: -72%
+- Guanajuato: -64%
+- Estado de México: -61%
+- Jalisco: -58%
+- Nuevo León: -68%
+- Sonora: -55%
+
+Sin embargo, el caso de Sinaloa muestra un patrón diferente: la tasa de
+homicidio doloso en ese estado aumentó 61.8% entre 2023 y 2024, vinculado
+con el conflicto interno del Cártel de Sinaloa.
+
+Para el primer bimestre de 2026, Guanajuato sigue encabezando la lista con
+9.4% del total nacional, seguido por Sinaloa (7.9%), Chihuahua (7.5%) y
+Baja California (7.2%), según datos del SESNSP publicados en marzo de 2026.
+
+=======================================================================
+4. DÉFICIT POLICIAL Y VIOLENCIA
+=======================================================================
+
+Ninguno de los estados con mayor concentración de homicidios alcanza siquiera
+el promedio nacional de 0.9 policías por cada mil habitantes. El estándar
+mínimo recomendado por el SESNSP es de 1.8 policías por cada mil habitantes.
+Este déficit policial estructural es identificado como un factor correlacionado
+con la alta incidencia delictiva en esas entidades (La Jornada, abril 2026,
+citando informe FASP-ASF).
+
+=======================================================================
+REFERENCIAS
+=======================================================================
+- SESNSP. Incidencia Delictiva del Fuero Común 2024. Abril 2025.
+- Integralia. Reporte Anual de Incidencia Delictiva en México 2024. Febrero 2025.
+- Coparmex. Monitor de Seguridad: Asesinatos. Noviembre 2023.
+- Nexos / Causa en Común. "Incidencia delictiva y algunas anomalías". 2025.
+- La Jornada. "Concentran 4 estados un tercio de homicidios dolosos en México". Abril 2026.
+- Infobae. "Repuntan homicidios en México". Febrero 2024.
+- SESNSP / BajaNews. "Homicidios dolosos bajan 44% en México". Marzo 2026.
